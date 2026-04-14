@@ -1,0 +1,6 @@
+{
+  "name": "pi-image-to-webp",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "image-to-webp", "webp", "image-optimization"]
+}
